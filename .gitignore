@@ -1,0 +1,22 @@
+# Java/Maven
+Labkeeper/target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Vue/Node
+labkeepervue/node_modules/
+labkeepervue/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+*.env
+*.env.local
